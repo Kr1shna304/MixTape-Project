@@ -106,7 +106,6 @@ def rate_song(user_id: str, song_id: str, score: int) -> Rating:
         db.session.add(rating)
 
     db.session.commit()
-
     return rating
 
 
